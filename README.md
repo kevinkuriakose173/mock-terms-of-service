@@ -1,1 +1,0 @@
-# mock-terms-of-service
